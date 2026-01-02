@@ -1,11 +1,19 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 🚀 TradeLens AI - Ultra Pro
 
-  <h1>Built with AI Studio</h2>
+Plataforma de inteligência quantitativa e análise institucional baseada em SMC/ICT, movida pela rede neural **Gemini 3 Pro**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🧠 Recursos Principais
+- **Neural Heartbeat**: Sentimento do mercado global em tempo real.
+- **Scanner Pro**: Análise de Order Blocks, FVG e Liquidez via IA.
+- **Ledger System**: Diário de trades com métricas de performance.
+- **Radar Live**: Sinais institucionais com score de confiança.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🛠️ Stack Tecnológica
+- **Framework**: React 19 (Vite)
+- **IA**: Google Gemini 3 Pro API
+- **Estilização**: Tailwind CSS
+- **Deploy**: Vercel
 
-</div>
+## ⚙️ Configuração
+Certifique-se de adicionar a variável de ambiente `API_KEY` no painel da Vercel com sua chave da Google AI Studio.
